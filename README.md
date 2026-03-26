@@ -1,1 +1,1 @@
-# trivia-quiz-app
+# Trivia-Quiz-App
